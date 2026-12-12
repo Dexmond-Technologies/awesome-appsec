@@ -1,0 +1,6 @@
+{
+    "free": true,
+    "name": "Dexmond Security Benchmarks",
+    "remark": "Open-source (MIT) reproducible AppSec benchmark suite and empirical audit datasets covering 327 Docker MCP Registry servers, 25 public Supabase/PostgreSQL OSS repositories (1,078 SQL migrations), and 60 synthetic fixtures across RLS, secrets/DLP, 17-CWE sinks, and MCP 2025-06-18 tool poisoning.",
+    "url": "https://github.com/Dexmond-Technologies/dexmond-security-benchmarks"
+}
